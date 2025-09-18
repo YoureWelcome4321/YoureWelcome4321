@@ -24,43 +24,35 @@
 
 ### 🎯 Обо мне
 
-Я **фронтенд-разработчик**, который превращает дизайн в живые, отзывчивые и красивые интерфейсы. Мой стек — это **React для веба, React Native для мобильных приложений**, а в качестве инструментов стилизации — **Tailwind CSS** для скорости и гибкости.
-
-🔹 **Что я делаю лучше всего:**
+- Финалист PROD2025
+- Финалист конкурса проектов от Центрального университета
 - Создаю адаптивные веб-приложения на **React + Tailwind CSS**
-- Разрабатываю нативные мобильные приложения под **iOS и Android** с помощью **React Native**
-- Верстаю семантичный и доступный **HTML**, пишу чистый **JavaScript**
-- Решаю сложные UI/UX задачи: кастомные скроллы, анимации, формы, навигация
-- Интегрирую API, управляю состоянием, оптимизирую производительность
+- Учусь разрабатывать мобильные приложения под **iOS и Android** с помощью **React Native** (В дальнейшем планирую изучить Kotlin и Swift)
+- Активный пользователь Framer Motion: кастомные скроллы, анимации
+- Работаю с бекендом
 
 🔹 **Чем увлекаюсь:**
-- Созданием образовательных и школьных приложений (например, **School Hub** 🎓)
-- Изучением новых хуков, библиотек и паттернов проектирования
-- Рефакторингом кода до идеального состояния ✨
+- Созданием различных проектов в свободное время
+- Изучением новых технологий
+- Игрой на гитаре
 
 ---
 
-### 💡 Текущий проект: **School Hub**
+### 💡 Текущий проект: **Школа+**
 
 > Мобильное приложение для школьников: расписание, клубы, новости — всё в одном месте.
 
 - **Технологии:** React Native, Expo, JavaScript, AsyncStorage, React Navigation
 - **Фичи:**
-  - Умное расписание с переключением по дням и свайпами
-  - Система клубов с созданием, фильтрацией и вступлением
-  - Выпадающие списки с прокруткой и поиском (Tailwind-подобный UI)
-  - Адаптация дизайна под Android и iOS
+  - Система клубов с созданием и вступлением
   - Интеграция с Telegram
+  - Свежие новости из жизни школы
 
-📌 *Репозиторий будет опубликован в ближайшее время.*
-
----
 
 ### 🛠️ Мой технический стек
 
 <p>
   <code><img width="32" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React"/></code>
-  <code><img width="32" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React Native"/></code>
   <code><img width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/></code>
   <code><img width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/></code>
   <code><img width="32" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" alt="Tailwind CSS"/></code>
@@ -70,20 +62,12 @@
 
 ---
 
-### 📬 Давай свяжемся!
+### 📬 Мои соцсети:
 
 <p align="left">
-  <a href="https://t.me/club123" target="_blank">
+  <a href="https://t.me/YWA4321" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  
 </p>
 
----
-
-⭐ _Спасибо, что заглянул! Всегда открыт к новым проектам, интересным задачам и коллаборациям._
